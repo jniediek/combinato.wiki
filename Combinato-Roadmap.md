@@ -1,5 +1,3 @@
-# Combinato Roadmap
-
 2015-Nov-11
 
 Here I will try to lay out in which way I would like Combinato to move. This is of course meant as a basis for suggestions and discussion!
