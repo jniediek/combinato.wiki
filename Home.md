@@ -17,9 +17,6 @@ This is already partially implemented (e.g. `/combinato/util/get_folder_structur
 
 Of course it would make sense to include options that allow a handy selection of files on the command line. This is also true for some of the scripts in `/combinato/tools`, e.g. `old_format_output.py`.
 
-## Get rid of the multi-processing bug on Windows.
-This should be an easy thing to do, but I don't have Windows (since 14 years!)
-
 ## One command instead of all the `css-*` commands.
 Get rid of all the `css-*` commands and create a single `css-sorter` with subcommands like `extract`, `cluster`, `combine`. 
 Advantages
@@ -36,6 +33,8 @@ As soon as this repository is going to be public, travis-ci will become free to 
 1. Identify the important options for spike sorting and separate them from the options that only control appearance of the GUI.
 2. Make it possible to store options in a file along with the data, so that datasets can have different options coming with them.
 3. Properly log all actions in one log file per dataset.
+
+All this is of course easier when there is just one `css-` command already.
 
 ## Decide whether to get rid of positive and negative spikes in one file.
 For many users, the whole issue with positive/negative spikes is not relevant at all. The problem is that we have to be backwards-compatible!
