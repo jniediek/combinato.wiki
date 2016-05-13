@@ -1,1 +1,3 @@
-[[Combinato Home|Home]]
+[Combinato Repository](../..)
+
+[[Combinato Wiki Home|Home]]
