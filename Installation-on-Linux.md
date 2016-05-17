@@ -10,7 +10,7 @@ If you do not use git, download Combinato from [https://github.com/jniediek/comb
 
 ## 2. Installing dependencies
 
-**It is possible to skip this step come back if you experience problems.**
+**It is possible to skip this step and come back in case of dependcy problems.**
 
 Combinato depends on `scipy`, `pywt`, `matplotlib`, `pytables`, and `pyqt`. Most modern Linux distributions have these packages installed by default. If you miss any of these packages, use your distribution's package manager to install them. 
 
