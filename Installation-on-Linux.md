@@ -21,12 +21,14 @@ Fro example, in Ubuntu and Debian
 installs all dependencies.
 
 
-## 3. Setting Paths
+## 3. Setting up the environment 
 
-Combinato uses an executable file as backend for clustering. To automatically select the correct file for your operating system, navigate your shell to the Combinato repository and run
+### 3.1 Choosing the right clustering backend 
+Combinato uses a compiled executable file as backend for clustering. To automatically select the correct file for your operating system, navigate your shell to the Combinato repository and run
 
 `python setup_options.py`.
 
+### 3.2 Setting Paths
 Combinato is organized as a collection of executable scripts. These are the files named `css-*` in the repository's main folder. To be able to execute these scripts, add the repository's folder to your `$PATH` as shown below.
 
 For some of the tools in the subdirectories `signalviewer` and `tools`, it is necessary to add the repository's folder to `$PYTHONPATH` as well.
@@ -56,5 +58,9 @@ In case everything worked, you will see the following output:
     Found display
     Found 'montage', plotting continuous data possible.
 
-# 5. Support
+# 5. Running the Tutorial
+
+You are now ready to do the [[Combinato tutorial||Tutorial]].
+
+# 6. Support
 In case of any errors, feel free to contact me (Johannes) at `jonied@posteo.de`.
