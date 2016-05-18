@@ -49,4 +49,14 @@ As you can see, with the optimized options, Combinato generated 10 units. Each u
 
 ## 3. Manual optimization
 
-As explained in [[Part I|Tutorial-Synthetic-Data]], use `css-gui` to further split apart under-clustered units. You can also set all units to _Single Unit_ in `css-gui` (all units are considered multi-units by default).
+As explained in [[Part I|Tutorial-Synthetic-Data]], use `css-gui` to further split apart under-clustered units. You can also set all units to _Single Unit_ in `css-gui` (all units are considered multi-units by default):
+
+![Setting units to single unit](images/css-gui_simulation_5_groups_optimized.png)
+
+If you then save your modifications and re-plot the results (`css-plot-sorted --label sort_pos_optimized`), the result will be this:
+
+![Manually optimized clustering results of Simulation 5](images/sorted_unknown_simulation_5_optimized_manual.png)
+
+This is a rather nice result. Congratulations!
+
+You can now move on to [[real data|Tutorial-Real-Data]].
