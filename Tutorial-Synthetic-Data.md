@@ -31,7 +31,7 @@ After a few seconds, the folder `simulation_5` contains the sorted data.
 
 
 ## 4. Checking Results
-Now we would like to see the output of the clustering procedure. There are two main ways for visualization.
+Now we would like to see the output of the clustering procedure. There are two main ways for visualization: overview plots and the graphical user interface.
 
 ### 4.1 Using overview plots
 
@@ -43,7 +43,7 @@ There is now a folder `overview`, containing just one plot:
 
 ![Clusters from Simulation 5](images/sorted_unknown_simulation_5_pos_sort_pos_simple.png "Clusters generated from Simulation 5")
 
-The red numbers 1. through 4. point at a few problems with the clustering that we are going to solve soon.
+The red numbers 1. through 4. point at a few problems with the clustering that we are going to solve in the next part of the tutorial.
 
 ### 4.2 Using the graphical user interface
 
@@ -53,7 +53,7 @@ You will see this (or a similar) screen:
 
 ![Simulation 5 Cluster 4 in the GUI](images/css-gui_simulation_5_class_4.png)
 
-Go through the individual cluster groups by using the pull down menu. The plots on the right hand side update automatically. In our screenshot you can see that the unit displayed is "under-clustered": it should be split apart further. We will solve this problem later in this tutorial.
+Go through the individual cluster groups by using the pull down menu. The plots on the right hand side update automatically. In our screenshot you can see that the unit displayed is "under-clustered": it should be split apart further. We are goingto solve this problem in the next part of the tutorial.
 
 Now, click on the "All Groups" tab. You will see this (or a similar) screen:
 
@@ -65,3 +65,5 @@ Here you see an overview of all cluster groups contained in Simulation 5. In som
 - The last step is to click into the new, empty group (red 2. in the screenshot).
 
 You can save your modification by clicking File, Save.
+
+Congratulations! You mastered Part I of the Tutorial. Go to [[Part II|Tutorial-Synthetic-Data-II]].
