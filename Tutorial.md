@@ -1,8 +1,4 @@
-# Welcome
+# Combinato Tutorial 
 
-- [[Quick start|Tutorial-Quick]]
-- [[Extracting spikes|Tutorial-Extraction]]
-- [[Detecting artifacts|Tutorial-Artifacts]]
-- [[Spike Overview|Tutorial-Plotting]]
-- [[Spike Clustering|Tutorial-Clustering]]
-- [[Using the GUI|Tutorial-GUI]]
+- [[Part I: Extracting and Sorting, Visualization|Tutorial-Synthetic]]
+- [[Part II: Changing Options|Tutorial-Synthetic-II]]
