@@ -60,7 +60,10 @@ In case everything worked, you will see the following output:
 
 # 5. Running the Tutorial
 
-You are now ready to do the [[Combinato tutorial||Tutorial]].
+You are now ready to do the Combinato tutorial.
+- [[Part I|Tutorial-Synthetic-Data]]
+- [[Part II|Tutorial-Synthetic-Data-II]] 
+- [[Part III|Tutorial-Real-Data]] 
 
 # 6. Support
 In case of any errors, feel free to contact me (Johannes) at `jonied@posteo.de`.
