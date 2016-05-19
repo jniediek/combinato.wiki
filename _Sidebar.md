@@ -13,7 +13,8 @@
 ## More information 
 - [[FAQ|FAQ]]
 - [[Detailed information||Details]]
+- [[Continuous signal viewer||Signalviewer.md]]
+- [[Post Sorting Artifact Options||Post-Sorting-Artifacts.md]]
 
 ## Back to the Code
 [Combinato Repository](..)
-
