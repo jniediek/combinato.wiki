@@ -14,8 +14,8 @@
 - [[FAQ|FAQ]]
 - [[Detailed information|Details]]
 - [[Using the GUI|Gui-Keys]]
-- [[Continuous signal viewer|Signalviewer.md]]
-- [[Post Sorting Artifact Options|Post-Sorting-Artifacts.md]]
+- [[Continuous signal viewer|Signalviewer]]
+- [[Post Sorting Artifact Options|Post-Sorting-Artifacts]]
 
 ## Back to the Code
 [Combinato Repository](..)
