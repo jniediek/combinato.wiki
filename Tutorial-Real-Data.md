@@ -1,9 +1,9 @@
 # Tutorial Part III
 
-In this part of the tutorial we will finally work with real data.
+In this part of the tutorial we will finally work with real data recorded from the right hippocampus.
 
 ## 1. Download the data
-Download the file `CSC67.ncs`.
+Download the file [CSC67.ncs](https://uni-bonn.sciebo.de/index.php/s/K1NLbTjVmO1Hx19). The password is `combi_data`.
 
 ## 2. Extract spikes and mask artifacts
 Similar to before, run
