@@ -13,6 +13,7 @@
 ## More information 
 - [[FAQ|FAQ]]
 - [[Detailed information|Details]]
+- [[Using the GUI|Gui-Keys]]
 - [[Continuous signal viewer|Signalviewer.md]]
 - [[Post Sorting Artifact Options|Post-Sorting-Artifacts.md]]
 

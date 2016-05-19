@@ -1,6 +1,6 @@
 # The Signalviewer
 
-![Signalviewer screenshot](screenshot_signalviewer.png)
+![Signalviewer screenshot](images/screenshot_signalviewer.png)
 
 ## Converting files
 

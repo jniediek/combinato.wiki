@@ -1,3 +1,5 @@
+![The Combinato GUI](images/screenshot_css-gui.png)
+
 ## Installation
 - [[Installation on Linux|Installation-on-Linux]]
 - [[Installation on Windows|Installation-on-Windows]]
@@ -11,6 +13,7 @@
 ## More information 
 - [[FAQ|FAQ]]
 - [[Detailed information|Details]]
+- [[Using the GUI|Gui-Keys]]
 - [[Continuous signal viewer|Signalviewer.md]]
 - [[Post Sorting Artifact Options|Post-Sorting-Artifacts.md]]
 

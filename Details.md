@@ -1,6 +1,4 @@
-# Combinato Spike Sorting
-
-![Screenshot of css-gui](images/screenshot_css-gui.png "Screenshot")
+# Combinato Spike Sorting: Implementation and Usage Details 
 
 ## Origin
 The spike sorting part of this repository borrows many ideas from WaveClus ([Journal Article][0], [Website][2]) by Rodrigo Quian Quiroga.
@@ -103,7 +101,7 @@ and use `css-mask-artifacts --help` to read more about command line options.
 
 Use `css-plot-extracted` to create plots of the spikes after artifact removal. These plots display the different artifact types, and also visualize cumulative spike counts over time. `css-overview-gui` displays these plots in a convenient way.
 
-![Screenshot of css-overview-gui](doc/screenshot_css-overview-gui.png "Screenshot")
+![Screenshot of css-overview-gui](images/screenshot_css-overview-gui.png "Screenshot")
 
 
 ### Sorting spikes
