@@ -1,7 +1,5 @@
 # Welcome to the Combinato Wiki
 
-![The Combinato GUI](images/screenshot_css-gui.png)
-
 ## Installation
 - [[Installation on Linux|Installation-on-Linux]]
 - [[Installation on Windows|Installation-on-Windows]]
