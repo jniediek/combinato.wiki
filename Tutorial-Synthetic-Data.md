@@ -21,6 +21,8 @@ After downloading the simulated data, move the command prompt to the folder wher
 
 There is now a folder `simulation_5`, containing one file `data_simulation_5.h5`.
 
+If you would like to use your own Matlab file, store the data in a variable `data` and the sampling rate in a variable `sr`.
+
 ## 3. Clustering Spikes 
 
 In this tutorial we try to keep things simple. So just enter

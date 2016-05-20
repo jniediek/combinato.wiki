@@ -37,7 +37,7 @@ Combinato uses an executable file as backend for clustering. To automatically se
 `python setup_options.py`.
 
 
-# 5. Testing the Installation
+## 5. Testing the Installation
 
 1. Open a new shell
 2. Navigate to the Combinato repository
@@ -54,7 +54,7 @@ In case everything worked, you will see the following output:
 
 If you see `Plotting continuous data will not work`, don't worry. This feature requires ImageMagick, but it is not crucial.
 
-# 6. Using the Combinato Scripts
+## 6. Using the Combinato Scripts
 
 In Windows, you cannot simply run the scripts named `css-*`, but you have to prepend `python` to each command. For example, to run `css-simple-clustering`, enter
 
@@ -66,5 +66,5 @@ or, if the current directory of your command prompt is different from the Combin
 
 This is cumbersome, and this problem does not exist with Linux and OS X. See the [[FAQ|FAQ]] to learn why Combinato is made this way.
 
-# 7. Support
+## 7. Support
 In case of any errors, feel free to contact me (Johannes) at `jonied@posteo.de`.
