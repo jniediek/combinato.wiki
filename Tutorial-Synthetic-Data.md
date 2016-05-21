@@ -11,7 +11,7 @@ Download the file.
 
 The simulated data was produced by Carlos Pedreira and colleagues. Details can be found in: 
 
-Pedreira, C., Martinez, J., Ison, M. J., Quian Quiroga, R.: "How many neurons can we see with current spike sorting algorithms?" Journal of Neuroscience Methods 211 (1), 2012. [doi:10.1016/j.jneumeth.2012.07.010](doi:10.1016/j.jneumeth.2012.07.010).
+Pedreira, C., Martinez, J., Ison, M. J., Quian Quiroga, R.: "How many neurons can we see with current spike sorting algorithms?" Journal of Neuroscience Methods 211 (1), 2012. [doi:10.1016/j.jneumeth.2012.07.010](doi:10.1016/j.jneumeth.2012.07.010) http://www.sciencedirect.com/science/article/pii/S0165027012002749.
 
 ## 2. Extracting Spikes
 
