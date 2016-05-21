@@ -6,6 +6,8 @@ In this part of the tutorial we will finally work with real data recorded from t
 Download the file [CSC67.ncs](https://uni-bonn.sciebo.de/index.php/s/K1NLbTjVmO1Hx19). The password is `combi_data`.
 
 ## 2. Extract spikes and mask artifacts
+First make sure to delete the `local_options.py` and `local_options.pyc` files if they are still around them from a previous part of the tutorial.
+
 Similar to before, run
 
 `css-extract --files CSC67.ncs`
@@ -27,6 +29,10 @@ Both plots are saved in the `overview` folder:
 
 ![Plot of extracted spikes](images/spikes_RMH3_CSC67_pos.png)
 
+You can use the program `css-overview-gui` to visualize summary statistics of all channels, and to quickly display the overview plots.
+
+![Screenshot of overview-gui](images/screenshot_overview_2.png)
+
 ## 3. Cluster the data
 
 Just as before, run 
@@ -45,15 +51,44 @@ to create an overview plot:
 
 ![Plot of sorted spikes from CSC67](images/sorted_unknown_CSC67_pos_sort_pos_simple.png)
 
+You can also display this plot within `css-overview-gui`. This is useful if you work with *job files* (not part of the tutorial).
+
+The overview plot shows a few problems: 
+
+- Units 3 and 8 are artifacts
+- Units 5 and 7 look quite similar and should maybe be merged.
+
+We will now use the `css-gui` to fix these problems.
+
 ### 4.2 Using the graphical user interface
 
-## 5. Working with raster plots
+Open `css-gui` and load `CSC67` (File, Open). Then find the artifacts in the pull down menu. To move a cluster to the group *Artifacts*, just click on it and press `A`.
+
+![Marking artifacts](images/css-gui_mask_artifact.png)
+
+To decide whether to merge units 5 and 7 or not, use the Tab *Correlations*:
+![GUI with real data, 2](images/css-gui_realdata_screenshot_2.png)
+
+
+## 5. Outlook
+
+Combinato offers many possibilities not discussed in the tutorial. Among these are
+- Splitting the clustering-combination procedure into individual programs for tuning
+- Working with job files created in `css-overview-gui`
+- Extracting or sorting only parts of data files, indicated by time ranges
+- Excluding time ranges from the sorting procedure (e.g. for known periods of contamination)
+- And many more. Also use `--help` as an option to all `css-*` programs!
+
+## 6. Working with raster plots
+
+One very handy feature of Combinato is that you can create raster plots on-line in `css-gui`. This looks like this:
 
 One unit responds to the tie (both to the image and the written name in German):
 ![GUI with real data, 1](images/css-gui_realdata_screenshot_1.png)
 
-One cluster typically follows the other one. We decide to merge them:
-![GUI with real data, 2](images/css-gui_realdata_screenshot_2.png)
-
-The merged unit responds to the strawberry (but not to the written name):
+Another unit responds to the strawberry (but not to the written name):
 ![GUI with real data, 3](images/css-gui_realdata_screenshot_3.png)
+
+Feel free to contact me (`jonied@posteo.de`) for instructions on how to supply the stimulus material!
+
+Congratulations! You mastered the Combinato tutorial.
