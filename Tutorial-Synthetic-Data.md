@@ -55,7 +55,7 @@ You will see this (or a similar) screen:
 
 ![Simulation 5 Cluster 4 in the GUI](images/css-gui_simulation_5_class_4.png)
 
-Go through the individual cluster groups by using the pull down menu. The plots on the right hand side update automatically. In our screenshot you can see that the unit displayed is "under-clustered": it should be split apart further. We are goingto solve this problem in the next part of the tutorial.
+Go through the individual cluster groups by using the pull down menu. The plots on the right hand side update automatically. In our screenshot you can see that the unit displayed is "under-clustered": it should be split apart further. We are going to solve this problem in the next part of the tutorial.
 
 Now, click on the "All Groups" tab. You will see this (or a similar) screen:
 
