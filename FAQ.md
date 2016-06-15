@@ -17,7 +17,7 @@
 
 
 ### Why does Combinato over-cluster the data?
-There is always a trade-off between over- and under-clustering. The rationale is that Combinato enables you to sample the full spectrum of over-/under-clustering by tuning handful of parameters. If the default parameters (`combinato/options.py`) create over-clustered data, play around with the parameters. Other spike sorting programs might not give you the option to over-cluster, but then they are likely to under-cluster, which might not always be desired either.
+There is always a trade-off between over- and under-clustering. The rationale is that Combinato enables you to sample the full spectrum of over-/under-clustering by tuning a handful of parameters. If the default parameters (`combinato/options.py`) create over-clustered data, play around with the parameters. Other spike sorting programs might not give you the option to over-cluster, but then they are likely to under-cluster, which might not always be desired either.
 
 ### Why is it so complicated to install Combinato?
 1. If you are used to the Linux shell, git, and Python, then installing Combinato is very easy. This is just a different ecosystem than Windows and Matlab.

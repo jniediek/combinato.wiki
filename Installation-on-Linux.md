@@ -14,7 +14,7 @@ If you do not use git, download Combinato from [https://github.com/jniediek/comb
 
 Combinato depends on `scipy`, `pywt`, `matplotlib`, `pytables`, and `pyqt`. Most modern Linux distributions have these packages installed by default. If you miss any of these packages, use your distribution's package manager to install them. 
 
-Fro example, in Ubuntu and Debian
+For example, in Ubuntu and Debian
 
 `sudo apt-get install python-scipy python-matplotlib python-pywt python-tables python-qt4`
 
