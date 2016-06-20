@@ -1,0 +1,354 @@
+\documentclass[letterpaper]{article}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\usepackage{fixltx2e} % provides \textsubscript
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+\else % if luatex or xelatex
+  \ifxetex
+    \usepackage{mathspec}
+  \else
+    \usepackage{fontspec}
+  \fi
+  \defaultfontfeatures{Ligatures=TeX,Scale=MatchLowercase}
+\fi
+% use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+% use microtype if available
+\IfFileExists{microtype.sty}{%
+\usepackage{microtype}
+\UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\usepackage{hyperref}
+\hypersetup{unicode=true,
+            pdfborder={0 0 0},
+            breaklinks=true}
+\urlstyle{same}  % don't use monospace font for urls
+\IfFileExists{parskip.sty}{%
+\usepackage{parskip}
+}{% else
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt plus 2pt minus 1pt}
+}
+\setlength{\emergencystretch}{3em}  % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{0}
+% Redefines (sub)paragraphs to behave more like sections
+\ifx\paragraph\undefined\else
+\let\oldparagraph\paragraph
+\renewcommand{\paragraph}[1]{\oldparagraph{#1}\mbox{}}
+\fi
+\ifx\subparagraph\undefined\else
+\let\oldsubparagraph\subparagraph
+\renewcommand{\subparagraph}[1]{\oldsubparagraph{#1}\mbox{}}
+\fi
+
+\date{}
+
+\begin{document}
+\title{Installation Instructions for Combinato}
+\author{Johannes Niediek}
+\maketitle
+\tableofcontents
+
+\section{General Remark}
+The documentation of Combinato, including the installation instructions, is maintained as a Wiki at \url{https://github.com/jniediek/combinato/wiki}. This PDF file was created from the Wiki automatically by Pandoc (\url{http://pandoc.org}).
+
+In case of any questions regarding the installation or usage of Combinato, feel free to contact Johannes Niediek (\texttt{jonied@posteo.de}).
+\newpage
+\section{Combinato Installation Instructions for
+Linux}\label{combinato-installation-instructions-for-linux}
+
+\subsection{1. Getting the code}\label{getting-the-code}
+
+If you use git, clone the repository:
+
+\texttt{git\ clone\ https://github.com/jniediek/combinato.git}
+
+If you do not use git, download Combinato from
+\url{https://github.com/jniediek/combinato/archive/master.zip}.
+
+\subsection{2. Installing dependencies}\label{installing-dependencies}
+
+\textbf{It is possible to skip this step and come back in case of
+dependcy problems.}
+
+Combinato depends on \texttt{scipy}, \texttt{pywt}, \texttt{matplotlib},
+\texttt{pytables}, and \texttt{pyqt}. Most modern Linux distributions
+have these packages installed by default. If you miss any of these
+packages, use your distribution's package manager to install them.
+
+For example, in Ubuntu and Debian
+
+\texttt{sudo\ apt-get\ install\ python-scipy\ python-matplotlib\ python-pywt\ python-tables\ python-qt4}
+
+installs all dependencies.
+
+\subsection{3. Setting up the
+environment}\label{setting-up-the-environment}
+
+\subsubsection{3.1 Choosing the right clustering
+backend}\label{choosing-the-right-clustering-backend}
+
+Combinato uses a compiled executable file as backend for clustering. To
+automatically select the correct file for your operating system,
+navigate your shell to the Combinato repository and run
+
+\texttt{python\ setup\_options.py}.
+
+\subsubsection{3.2 Setting Paths}\label{setting-paths}
+
+Combinato is organized as a collection of executable scripts. These are
+the files named \texttt{css-*} in the repository's main folder. To be
+able to execute these scripts, add the repository's folder to your
+\texttt{\$PATH} as shown below.
+
+For some of the tools in the subdirectories \texttt{signalviewer} and
+\texttt{tools}, it is necessary to add the repository's folder to
+\texttt{\$PYTHONPATH} as well.
+
+For example, my Combinato repository is in
+
+\texttt{/home/johannes/combinato}
+
+and my shell's configuration (\texttt{/home/johannes/.bashrc}) contains
+
+\begin{verbatim}
+PATH=$PATH:/home/johannes/combinato
+PYTHONPATH=$PYTHONPATH:/home/johannes/combinato
+export PATH PYTHONPATH
+\end{verbatim}
+
+\subsection{4. Testing the Installation}\label{testing-the-installation}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Open a new shell
+\item
+  Navigate to the Combinato repository
+\item
+  Enter \texttt{python\ tools/test\_installation.py}
+\end{enumerate}
+
+In case everything worked, you will see the following output:
+
+\begin{verbatim}
+Found Combinato
+Found SPC binary
+Your version of pytables is 3.2.2
+Combinato clustering setup: no problems detected.
+Found display
+Found 'montage', plotting continuous data possible.
+\end{verbatim}
+
+%\subsection{5. Running the Tutorial}\label{running-the-tutorial}
+%
+%You are now ready to do the Combinato tutorial. - {[}{[}Part
+%I\textbar{}Tutorial-Synthetic-Data{]}{]} - {[}{[}Part
+%II\textbar{}Tutorial-Synthetic-Data-II{]}{]} - {[}{[}Part
+%III\textbar{}Tutorial-Real-Data{]}{]}
+%
+%\subsection{6. Support}\label{support}
+%
+%In case of any errors, feel free to contact me (Johannes) at
+%\texttt{jonied@posteo.de}.
+%
+\newpage
+\section{Combinato Installation Instructions for
+Windows}\label{combinato-installation-instructions-for-windows}
+
+\subsection{1. General Remark}\label{general-remark}
+
+Combinato works well on Windows, but it is primarily developed for
+Linux. Combinato is organized as a set of command line tools, which is
+optimal for remote servers and shell scripting, but might be cumbersome
+on Windows computers.
+
+So please consider using Combinato on Linux (or OS X). If you decide to
+use Windows, here are the instructions.
+
+\subsection{2. Installing Python}\label{installing-python}
+
+Any Python distribution should work. We use Combinato with Anaconda for
+Windows by Continuum. For now, please use the Python 2.7 version.
+
+You can download Anaconda from \url{https://www.continuum.io/downloads}.
+
+Anaconda contains all packages that Combinato depends on
+(\texttt{scipy}, \texttt{matplotlib}, \texttt{pytables}, \texttt{pywt},
+\texttt{pyqt}).
+
+If you are completely new to Python, you can now run the Anaconda ``Test
+Drive'' at \url{http://conda.pydata.org/docs/test-drive.html}.
+
+\subsection{3. Getting the Combinato
+code}\label{getting-the-combinato-code}
+
+If you use git, clone the repository:
+
+\texttt{git\ clone\ https://github.com/jniediek/combinato.git}
+
+If you do not use git, download Combinato from
+\url{https://github.com/jniediek/combinato/archive/master.zip}.
+
+Save the repository to a convenient place, for example
+
+\texttt{C:\textbackslash{}Users\textbackslash{}YourUsername\textbackslash{}Anaconda\textbackslash{}Lib\textbackslash{}site-packages}.
+
+\subsection{4. Setting Paths}\label{setting-paths-1}
+
+Combinato uses an executable file as backend for clustering. To
+automatically select the correct file for your operating system,
+navigate your shell to the Combinato repository and run
+
+\texttt{python\ setup\_options.py}.
+
+\subsection{5. Testing the
+Installation}\label{testing-the-installation-1}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Open a new shell
+\item
+  Navigate to the Combinato repository
+\item
+  Enter \texttt{python\ tools/test\_installation.py}
+\end{enumerate}
+
+In case everything worked, you will see the following output:
+
+\begin{verbatim}
+Found Combinato
+Found SPC binary
+Your version of pytables is 3.2.2
+Combinato clustering setup: no problems detected.
+Found display
+Found 'montage', plotting continuous data possible.
+\end{verbatim}
+
+If you see \texttt{Plotting\ continuous\ data\ will\ not\ work}, don't
+worry. This feature requires ImageMagick, but it is not crucial.
+
+\subsection{6. Using the Combinato
+Scripts}\label{using-the-combinato-scripts}
+
+In Windows, you cannot simply run the scripts named \texttt{css-*}, but
+you have to prepend \texttt{python} to each command. For example, to run
+\texttt{css-simple-clustering}, enter
+
+\texttt{python\ css-simple-clustering},
+
+or, if the current directory of your command prompt is different from
+the Combinato repository (this will almost always be the case!),
+
+\texttt{python\ C:\textbackslash{}Path\textbackslash{}To\textbackslash{}Combinato\textbackslash{}css-simple-clustering}.
+
+This is cumbersome, and this problem does not exist with Linux and OS X.
+See the FAQ to learn why Combinato is made this
+way.
+
+%\subsection{7. Support}\label{support-1}
+%
+%In case of any errors, feel free to contact me (Johannes) at
+%\texttt{jonied@posteo.de}.
+%
+\newpage
+\section{Combinato Installation Instructions for OS
+X}\label{combinato-installation-instructions-for-os-x}
+
+\subsection{1. Installing Python}\label{installing-python-1}
+
+Any Python distribution should work. We use Combinato with Anaconda for
+OS X by Continuum. For now, please use the Python 2.7 version.
+
+You can download Anaconda from \url{https://www.continuum.io/downloads}.
+
+Anaconda contains all packages that Combinato depends on
+(\texttt{scipy}, \texttt{matplotlib}, \texttt{pytables}, \texttt{pywt},
+\texttt{pyqt}).
+
+If you are completely new to Python, you can now run the Anaconda ``Test
+Drive'' at \url{http://conda.pydata.org/docs/test-drive.html}.
+
+\subsection{2. Getting the Combinato
+code}\label{getting-the-combinato-code-1}
+
+If you use git, clone the repository:
+
+\texttt{git\ clone\ https://github.com/jniediek/combinato.git}
+
+If you do not use git, download Combinato from
+\url{https://github.com/jniediek/combinato/archive/master.zip}.
+
+Save the repository to a convenient place, for example
+
+\texttt{/Applications/anaconda/lib/python2.7/site-packages}.
+
+\subsection{3. Setting Paths}\label{setting-paths-2}
+
+Combinato uses an executable file as backend for clustering. To
+automatically select the correct file for your operating system,
+navigate your shell to the Combinato repository and run
+
+\texttt{python\ setup\_options.py}.
+
+Combinato is organized as a collection of executable scripts. These are
+the files named \texttt{css-*} in the repository's main folder. To be
+able to execute these scripts, add the repository's folder to your
+\texttt{\$PATH}: The path is set in the file \texttt{.bash\_profile} in
+your user directory. For example, this file should contain a line like
+
+\texttt{export\ PATH=\$PATH:/Applications/anaconda/lib/python2.7/site-packages/combinato}.
+
+For some of the tools in the subdirectories \texttt{signalviewer} and
+\texttt{tools}, it is necessary to add the repository's folder to
+\texttt{\$PYTHONPATH} as well.
+
+\subsection{4. Testing the
+Installation}\label{testing-the-installation-2}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Open a new shell
+\item
+  Navigate to the Combinato repository
+\item
+  Enter \texttt{python\ tools/test\_installation.py}
+\end{enumerate}
+
+In case everything worked, you will see the following output:
+
+\begin{verbatim}
+Found Combinato
+Found SPC binary
+Your version of pytables is 3.2.2
+Combinato clustering setup: no problems detected.
+Found display
+Found 'montage', plotting continuous data possible.
+\end{verbatim}
+
+If you see \texttt{Plotting\ continuous\ data\ will\ not\ work}, don't
+worry. This feature requires ImageMagick, but it is not crucial.
+
+%\subsection{5. Running the Tutorial}\label{running-the-tutorial-1}
+%
+%You are now ready to do the Combinato tutorial. - {[}{[}Part
+%I\textbar{}Tutorial-Synthetic-Data{]}{]} - {[}{[}Part
+%II\textbar{}Tutorial-Synthetic-Data-II{]}{]} - {[}{[}Part
+%III\textbar{}Tutorial-Real-Data{]}{]}
+%
+%\subsection{6. Support}\label{support-2}
+%
+%In case of any errors, feel free to contact me (Johannes) at
+%\texttt{jonied@posteo.de}.
+
+\end{document}

@@ -2,7 +2,7 @@
 
 In this part we will tune some parameters to optimize the automatic sorting result from [[Part I|Tutorial-Synthetic-Data]]. 
 
-## 1. What's the Problem?
+## 1. What's the problem?
 
 We saw that Combinato created the following clustering result:
 
@@ -15,7 +15,7 @@ The problems are (the numbers refer to the red numbers in the plot):
 3. This is a multi-unit that should be further split apart.
 4. There are some spikes in this unit that should not be part of it.
 
-## 2. Fixing the Problems by Parameter Tuning
+## 2. Fix the problem by parameter tuning
 
 Create a file called `local_options.py` in the same folder that contains the `simulation_5` folder. The content of the file is the following:
 

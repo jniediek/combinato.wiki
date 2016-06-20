@@ -43,7 +43,7 @@ and my shell's configuration (`/home/johannes/.bashrc`) contains
     PYTHONPATH=$PYTHONPATH:/home/johannes/combinato
     export PATH PYTHONPATH
 
-# 4. Testing the Installation
+## 4. Testing the Installation
 
 1. Open a new shell
 2. Navigate to the Combinato repository
@@ -58,12 +58,12 @@ In case everything worked, you will see the following output:
     Found display
     Found 'montage', plotting continuous data possible.
 
-# 5. Running the Tutorial
+## 5. Running the Tutorial
 
 You are now ready to do the Combinato tutorial.
 - [[Part I|Tutorial-Synthetic-Data]]
 - [[Part II|Tutorial-Synthetic-Data-II]] 
 - [[Part III|Tutorial-Real-Data]] 
 
-# 6. Support
+## 6. Support
 In case of any errors, feel free to contact me (Johannes) at `jonied@posteo.de`.

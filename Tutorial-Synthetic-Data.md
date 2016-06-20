@@ -1,6 +1,6 @@
 # Tutorial Part I
 
-## 1. Download Sample Data
+## 1. Download sample data
 In this part of the tutorial, we will work with synthetic (simulated) data. We will work with the file 
 
 [http://bioweb.me/CPGJNM2012-dataset/simulation_5.mat](http://bioweb.me/CPGJNM2012-dataset/simulation_5.mat).
@@ -13,7 +13,7 @@ The simulated data was produced by Carlos Pedreira and colleagues. Details can b
 
 Pedreira, C., Martinez, J., Ison, M. J., Quian Quiroga, R.: "How many neurons can we see with current spike sorting algorithms?" Journal of Neuroscience Methods 211 (1), 2012. [doi:10.1016/j.jneumeth.2012.07.010](doi:10.1016/j.jneumeth.2012.07.010) http://www.sciencedirect.com/science/article/pii/S0165027012002749.
 
-## 2. Extracting Spikes
+## 2. Extract spikes
 
 After downloading the simulated data, move the command prompt to the folder where you stored it and enter
 
@@ -23,7 +23,7 @@ There is now a folder `simulation_5`, containing one file `data_simulation_5.h5`
 
 If you would like to use your own Matlab file, store the data in a variable `data` and the sampling rate in a variable `sr`.
 
-## 3. Clustering Spikes 
+## 3. Cluster the spikes 
 
 In this tutorial we try to keep things simple. So just enter
 
@@ -32,7 +32,7 @@ In this tutorial we try to keep things simple. So just enter
 After a few seconds, the folder `simulation_5` contains the sorted data.
 
 
-## 4. Checking Results
+## 4. Check the results
 Now we would like to see the output of the clustering procedure. There are two main ways for visualization: overview plots and the graphical user interface.
 
 ### 4.1 Using overview plots

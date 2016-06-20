@@ -1,0 +1,454 @@
+\documentclass[letterpaper]{article}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\usepackage{fixltx2e} % provides \textsubscript
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+\else % if luatex or xelatex
+  \ifxetex
+    \usepackage{mathspec}
+  \else
+    \usepackage{fontspec}
+  \fi
+  \defaultfontfeatures{Ligatures=TeX,Scale=MatchLowercase}
+\fi
+% use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+% use microtype if available
+\IfFileExists{microtype.sty}{%
+\usepackage{microtype}
+\UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\usepackage{hyperref}
+\hypersetup{unicode=true,
+            pdfborder={0 0 0},
+            breaklinks=true}
+\urlstyle{same}  % don't use monospace font for urls
+\usepackage{graphicx,grffile}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+\IfFileExists{parskip.sty}{%
+\usepackage{parskip}
+}{% else
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt plus 2pt minus 1pt}
+}
+\setlength{\emergencystretch}{3em}  % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{0}
+% Redefines (sub)paragraphs to behave more like sections
+\ifx\paragraph\undefined\else
+\let\oldparagraph\paragraph
+\renewcommand{\paragraph}[1]{\oldparagraph{#1}\mbox{}}
+\fi
+\ifx\subparagraph\undefined\else
+\let\oldsubparagraph\subparagraph
+\renewcommand{\subparagraph}[1]{\oldsubparagraph{#1}\mbox{}}
+\fi
+
+\date{}
+
+\begin{document}
+\author{Johannes Niediek}
+\title{Combinato Tutorial}
+\maketitle
+\tableofcontents
+
+\section{General remark}
+The Combinato documentation, including this tutorial, is maintained as a Wiki at \url{https://github.com/jniediek/combinato/wiki}. This PDF file was automatically created from the Wiki by Pandoc (\url{http://pandoc.org}).
+
+Feel free to contact Johannes Niediek (\texttt{jonied@posteo.de}) in case of any questions regarding Combinato.
+
+\newpage
+\section{Tutorial Part I}\label{tutorial-part-i}
+
+\subsection{1. Download sample data}\label{download-sample-data}
+
+In this part of the tutorial, we will work with synthetic (simulated)
+data. We will work with the file
+
+\url{http://bioweb.me/CPGJNM2012-dataset/simulation_5.mat}.
+
+Download the file.
+
+\subparagraph{For the curious}\label{for-the-curious}
+
+The simulated data was produced by Carlos Pedreira and colleagues.
+Details can be found in:
+
+Pedreira, C., Martinez, J., Ison, M. J., Quian Quiroga, R.: ``How many
+neurons can we see with current spike sorting algorithms?'' Journal of
+Neuroscience Methods 211 (1), 2012.
+\url{doi:10.1016/j.jneumeth.2012.07.010}
+http://www.sciencedirect.com/science/article/pii/S0165027012002749.
+
+\subsection{2. Extract spikes}\label{extract-spikes}
+
+After downloading the simulated data, move the command prompt to the
+folder where you stored it and enter
+
+\texttt{css-extract\ -\/-matfile\ simulation\_5.mat}.
+
+There is now a folder \texttt{simulation\_5}, containing one file
+\texttt{data\_simulation\_5.h5}.
+
+If you would like to use your own Matlab file, store the data in a
+variable \texttt{data} and the sampling rate in a variable \texttt{sr}.
+
+\subsection{3. Cluster the spikes}\label{cluster-the-spikes}
+
+In this tutorial we try to keep things simple. So just enter
+
+\texttt{css-simple-clustering\ -\/-datafile\ simulation\_5/data\_simulation\_5.h5}.
+
+After a few seconds, the folder \texttt{simulation\_5} contains the
+sorted data.
+
+\subsection{4. Check the results}\label{check-the-results}
+
+Now we would like to see the output of the clustering procedure. There
+are two main ways for visualization: overview plots and the graphical
+user interface.
+
+\subsubsection{4.1 Using overview plots}\label{using-overview-plots}
+
+Enter
+
+\texttt{css-plot-sorted\ -\/-label\ sort\_pos\_simple}.
+
+There is now a folder \texttt{overview}, containing just one plot:
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{../images/sorted_unknown_simulation_5_pos_sort_pos_simple.png}
+\caption{Clusters from Simulation 5}
+\end{figure}
+
+The red numbers 1. through 4. point at a few problems with the
+clustering that we are going to solve in the next part of the tutorial.
+
+\subsubsection{4.2 Using the graphical user
+interface}\label{using-the-graphical-user-interface}
+
+Enter \texttt{css-gui} and click on File, Open. You will see a list
+containing just one file, our Simulation 5. Click on OK.
+
+You will see this (or a similar) screen:
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{../images/css-gui_simulation_5_class_4.png}
+\caption{Simulation 5 Cluster 4 in the GUI}
+\end{figure}
+
+Go through the individual cluster groups by using the pull down menu.
+The plots on the right hand side update automatically. In our screenshot
+you can see that the unit displayed is ``under-clustered'': it should be
+split apart further. We are going to solve this problem in the next part
+of the tutorial.
+
+Now, click on the ``All Groups'' tab. You will see this (or a similar)
+screen:
+
+\includegraphics{../images/css-gui_simulation_5_groups.png} Here you see an
+overview of all cluster groups contained in Simulation 5. In some cases,
+clusters are grouped together in the wrong way. To solve this:
+
+\begin{itemize}
+\tightlist
+\item
+  First create a new group by clicking Actions, New Group.
+\item
+  Then click on one of the clusters you would like to move to the new
+  group (red 1. in the screenshot)
+\item
+  The last step is to click into the new, empty group (red 2. in the
+  screenshot).
+\end{itemize}
+
+You can save your modification by clicking File, Save.
+
+%Congratulations! You mastered Part I of the Tutorial. Go to {[}{[}Part
+%II\textbar{}Tutorial-Synthetic-Data-II{]}{]}.
+\newpage
+\section{Tutorial Part II}\label{tutorial-part-ii}
+
+%In this part we will tune some parameters to optimize the automatic
+%sorting result from {[}{[}Part I\textbar{}Tutorial-Synthetic-Data{]}{]}.
+
+\subsection{1. What's the problem?}\label{whats-the-problem}
+
+We saw that Combinato created the following clustering result:
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{../images/sorted_unknown_simulation_5_pos_sort_pos_simple.png}
+\caption{Clustering result of Simulation 5}
+\end{figure}
+
+The problems are (the numbers refer to the red numbers in the plot):
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  A cluster was wrongly designated an artifact.
+\item
+  Some spikes were not assigned to any cluster.
+\item
+  This is a multi-unit that should be further split apart.
+\item
+  There are some spikes in this unit that should not be part of it.
+\end{enumerate}
+
+\subsection{2. Fix the problem by parameter
+tuning}\label{fix-the-problem-by-parameter-tuning}
+
+Create a file called \texttt{local\_options.py} in the same folder that
+contains the \texttt{simulation\_5} folder. The content of the file is
+the following:
+
+\begin{verbatim}
+options = {'MaxClustersPerTemp': 7,
+           'RecursiveDepth': 2,
+           'MinInputSizeRecluster': 1000,
+           'MaxDistMatchGrouping': 1.6,
+           'MarkArtifactClasses': False,
+           'RecheckArtifacts': False}
+\end{verbatim}
+
+Then re-run the clustering procedure. At this point, you should use a
+different \emph{label}. Labels are names under which the clustering
+results are stored. By using different labels, you can save different
+clustering results from the same data and compare them later. So just
+enter
+
+\texttt{css-simple-clustering\ -\/-datafile\ simulation\_5/data\_simulation\_5.h5\ -\/-label\ optimized}.
+
+When the process is finished, enter
+
+\texttt{css-plot-sorted\ -\/-label\ sort\_pos\_optimized}.
+
+(The prefix \texttt{sort\_pos\_} is automatically prepended to the
+label).
+
+The sorting results are much better now:
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{../images/sorted_unknown_simulation_5_optimized.png}
+\caption{Optimized clustering results from Simulation 5}
+\end{figure}
+
+As you can see, with the optimized options, Combinato generated 10
+units. Each unit is displayed as a density plot along with its
+cumulative spike count (see the red frame for an example). Just next to
+the density plots, there is a list of all subclusters the unit consists
+of.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Unit 1 consists of 8 subclusters. Probably the 5th and 7th subclusters
+  should be made a different unit.
+\item
+  Unit 3 consists of 2 subclusters. These are very different and should
+  be split into two units using \texttt{css-gui}.
+\item
+  Unit 7 consists of 2 subclusters. The first of these could be split
+  further apart.
+\end{enumerate}
+
+\subsection{3. Manual optimization}\label{manual-optimization}
+
+As explained in Part I, use
+\texttt{css-gui} to further split apart under-clustered units. You can
+also set units to \emph{Single Unit} in \texttt{css-gui} (all units are
+considered multi-units by default):
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{../images/css-gui_simulation_5_groups_optimized.png}
+\caption{Setting units to single unit}
+\end{figure}
+
+If you then save your modifications and re-plot the results
+(\texttt{css-plot-sorted\ -\/-label\ sort\_pos\_optimized}), the result
+will be this:
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{../images/sorted_unknown_simulation_5_optimized_manual.png}
+\caption{Manually optimized clustering results of Simulation 5}
+\end{figure}
+
+This is a rather nice result. Congratulations!
+
+%You can now move on to {[}{[}Part III\textbar{}Tutorial-Real-Data{]}{]}
+%of the tutorial and finally work with real data.
+\newpage
+\section{Tutorial Part III}\label{tutorial-part-iii}
+
+In this part of the tutorial we will finally work with real data
+recorded from the right hippocampus.
+
+\subsection{1. Download the data}\label{download-the-data}
+
+Download the file \texttt{CSC67.ncs} from 
+
+\url{https://uni-bonn.sciebo.de/index.php/s/K1NLbTjVmO1Hx19}.
+
+The password is \texttt{combi\_data}.
+
+\subsection{2. Extract spikes and mask
+artifacts}\label{extract-spikes-and-mask-artifacts}
+
+First make sure to delete the \texttt{local\_options.py} and
+\texttt{local\_options.pyc} files if they are still around them from a
+previous part of the tutorial.
+
+Similar to before, run
+
+\texttt{css-extract\ -\/-files\ CSC67.ncs}
+
+to extract spikes. Then run
+
+\texttt{css-mask-artifacts\ -\/-datafile\ CSC67/data\_CSC67.h5}
+
+to mask artifacts before spike sorting.
+
+\subparagraph{For the curious}\label{for-the-curious-1}
+
+\begin{itemize}
+\tightlist
+\item
+  Run \texttt{css-plot-rawsignal} to create an overview plot of the raw
+  signal.
+\item
+  Run \texttt{css-plot-extracted\ -\/-datafile\ CSC67/data\_CSC67.h5} to
+  create an overview plot of the extracted spikes before sorting.
+\end{itemize}
+
+Both plots are saved in the \texttt{overview} folder:
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{../images/overview_RMH3_CSC67.png}
+\caption{Plot of raw signal}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{../images/spikes_RMH3_CSC67_pos.png}
+\caption{Plot of extracted spikes}
+\end{figure}
+
+You can use the program \texttt{css-overview-gui} to visualize summary
+statistics of all channels, and to quickly display the overview plots.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{../images/screenshot_overview_2.png}
+\caption{Screenshot of overview-gui}
+\end{figure}
+
+\subsection{3. Cluster the data}\label{cluster-the-data}
+
+Just as before, run
+
+\texttt{css-simple-clustering\ -\/-datafile\ CSC67/data\_CSC67.h5}
+
+\subsection{4. Check the results}\label{check-the-results-1}
+
+\subsubsection{4.1 Using overview plots}\label{using-overview-plots-1}
+
+Run
+
+\texttt{css-plot-sorted\ -\/-datafile\ CSC67/data\_CSC67.h5\ -\/-label\ sort\_pos\_simple}
+
+to create an overview plot:
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{../images/sorted_unknown_CSC67_pos_sort_pos_simple.png}
+\caption{Plot of sorted spikes from CSC67}
+\end{figure}
+
+You can also display this plot within \texttt{css-overview-gui}. This is
+useful if you work with \emph{job files} (not part of the tutorial).
+
+The overview plot shows a few problems:
+
+\begin{itemize}
+\tightlist
+\item
+  Units 3 and 8 are artifacts
+\item
+  Units 5 and 7 look quite similar and should maybe be merged.
+\end{itemize}
+
+We will now use the \texttt{css-gui} to fix these problems.
+
+\subsubsection{4.2 Using the graphical user
+interface}\label{using-the-graphical-user-interface-1}
+
+Open \texttt{css-gui} and load \texttt{CSC67} (File, Open). Then find
+the artifacts in the pull down menu. To move a cluster to the group
+\emph{Artifacts}, just click on it and press \texttt{A}.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{../images/css-gui_mask_artifact.png}
+\caption{Marking artifacts}
+\end{figure}
+
+To decide whether to merge units 5 and 7 or not, use the Tab
+\emph{Correlations}:
+\includegraphics{../images/css-gui_realdata_screenshot_2.png}
+
+\subsection{5. Outlook}\label{outlook}
+
+Combinato offers many possibilities not discussed in the tutorial. Among
+these are 
+\begin{itemize}
+		\item Splitting the clustering-combination procedure into
+individual programs for tuning
+		\item Working with job files created in
+\texttt{css-overview-gui} 
+		\item Extracting or sorting only parts of data
+files, indicated by time ranges
+		\item Excluding time ranges from the sorting
+procedure (e.g.~for known periods of contamination) 
+		\item And many more.
+Also use \texttt{-\/-help} as an option to all \texttt{css-*} programs!
+\end{itemize}
+\subsection{6. Working with raster
+plots}\label{working-with-raster-plots}
+
+One very handy feature of Combinato is that you can create raster plots
+on-line in \texttt{css-gui}. This looks like this:
+
+One unit responds to the tie (both to the image and the written name in
+German): 
+
+\includegraphics{../images/css-gui_realdata_screenshot_1.png}
+
+Another unit responds to the strawberry (but not to the written name):
+\includegraphics{../images/css-gui_realdata_screenshot_3.png}
+
+Feel free to contact me (\texttt{jonied@posteo.de}) for instructions on
+how to supply the stimulus material!
+
+Congratulations! You mastered the Combinato tutorial.
+
+\end{document}
