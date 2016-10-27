@@ -25,7 +25,7 @@ Advantages
 ## A proper test framework.
 Some very rudimentary tests are included in `combinato/tools/test_installation.py`, and some of the other files contain test code, that is mostly never called. I also have a few tests ready that I maintain outside the repository.
 
-As soon as this repository is going to be public, travis-ci will become free to use. I intend to use its excellent testing capabilities.
+Using travis-ci would also be a good option.
 
 ## Include proper handling of options and logging
 1. Identify the important options for spike sorting and separate them from the options that only control appearance of the GUI.
@@ -42,3 +42,5 @@ The managers in `combinato/manager` do what they are supposed to do, but the cod
 
 ## Python3 & Qt5.
 At some point at least Qt5 should be used. Python3 is not something that I consider highly relevant [at the moment].
+
+## Write a help page for the signalviewer.
