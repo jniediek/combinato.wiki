@@ -29,7 +29,7 @@ As soon as this repository is going to be public, travis-ci will become free to 
 
 ## Include proper handling of options and logging
 1. Identify the important options for spike sorting and separate them from the options that only control appearance of the GUI.
-2. Make it possible to store options in a file along with the data, so that datasets can have different options coming with them.
+2. Enhance the support of *options per dataset* (datasets can have different options coming with them). At the moment, a file `local_options.py` in the datafolder is parsed, but that's not the optimal way to do it.
 3. Properly log all actions in one log file per dataset.
 
 All this is of course easier when there is just one `css-` command already.
