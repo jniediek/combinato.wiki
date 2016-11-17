@@ -41,6 +41,7 @@ For many users, the whole issue with positive/negative spikes is not relevant at
 The managers in `combinato/manager` do what they are supposed to do, but the code is ugly. It should be possible to unify the code much more, once we list what exactly we need.
 
 ## Python3 & Qt5.
-At some point at least Qt5 should be used. Python3 is not something that I consider highly relevant [at the moment].
+- At some point at least Qt5 should be used.
+- The transition to Python3 is quite relevant now, see e.g. https://python3statement.github.io/
 
 ## Write a help page for the signalviewer.
