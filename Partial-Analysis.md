@@ -20,7 +20,7 @@ In `.ncs`-files, data are organized in consecutive *records*. Each such record c
 
 ## Excluding spikes from sorting
 
-If you would like to exclude spikes from further processing, you can use `css-mask-artifacts` with its argument `--exclude-ranges`. This option need the name of a file as argument. This file must have the following format:
+If you would like to exclude spikes from further processing, you can use `css-mask-artifacts` with its argument `--exclude-ranges FNAME`. Here, `FNAME` is the name of an auxiliary file with the following format:
 
 	start_exclude_1  stop_exclude_1
 	start_exclude_2	 stop_exclude_2
@@ -28,7 +28,7 @@ If you would like to exclude spikes from further processing, you can use `css-ma
 
 Each `start_exclude_i` and `stop_exclude_i` is a timestamp. All spikes in any of the intervals `(start_exclude_i, stop_exclude_i)` are  masked as artifacts by `css-mask-artifacts --exclude-ranges`.
 
-Note that spike timestamps are stored in milliseconds, whereas `.ncs`-files use microseconds.
+Note that spike timestamps are given in milliseconds, whereas `.ncs`-files use microseconds.
 
 ### Use cases
 - Known periods of excessive noise
