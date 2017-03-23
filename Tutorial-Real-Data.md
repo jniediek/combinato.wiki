@@ -64,6 +64,10 @@ We will now use the `css-gui` to fix these problems.
 
 Open `css-gui` and load `CSC67` (File, Open). Then find the artifacts in the pull down menu. To move a cluster to the group *Artifacts*, just click on it and press `A`.
 
+If you wonder what the purpose of the button labeled *Artifact* is: It is used to mark an entire group as artifact. This is useful if your analysis scripts acknowledge the different types of groups: you can then run your analyses for example for all groups, for non-artifacts only, or for single units only.
+
+If you would like to move an entire group to the artifacts group, use the *Correlations* tab and simply merge your group to the artifact group by selecting your group as *Group 1* and Artifacts as *Group 2*.
+
 ![Marking artifacts](images/css-gui_mask_artifact.png)
 
 To decide whether to merge units 5 and 7 or not, use the Tab *Correlations*:
