@@ -17,11 +17,13 @@ Pedreira, C., Martinez, J., Ison, M. J., Quian Quiroga, R.: "How many neurons ca
 
 After downloading the simulated data, move the command prompt to the folder where you stored it and enter
 
-`css-extract --matfile simulation_5.mat`.
+`css-extract --matfile simulation_5.mat --matfile-scale-factor 100`.
 
 There is now a folder `simulation_5`, containing one file `data_simulation_5.h5`.
 
-If you would like to use your own Matlab file, store the data in a variable `data` and the sampling rate in a variable `sr`.
+The option `--matfile-scale-factor 100` is necessary because Combinato assumes data to be stored in microvolts. To meet this requirement, the simulations used here have to be upscaled by a factor of 100.
+
+If you would like to use your own Matlab file, store the data in a variable `data` and the sampling rate in a variable `sr`. If your data is not stored in microvolts already, use the `--matfile-scale-factor` option.
 
 ## 3. Cluster the spikes 
 
