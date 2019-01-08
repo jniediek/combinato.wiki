@@ -11,9 +11,10 @@ To get Combinato, do the following
 
 	git clone git@github.com:jniediek/combinato
 
-Do checkout the the `qt5py3` branch, simply do
+To checkout the the `qt5py3` branch, simply do
 
 	cd combinato
 	git checkout qt5py3
+	python3 setup_options.py
 
 To go back to the old version of Combinato, do `git checkout master`.
