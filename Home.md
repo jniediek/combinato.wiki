@@ -5,14 +5,14 @@ _Combinato Spike Sorting_ is a software for spike extraction, automatic spike so
 
 Combinato Spike Sorting works very well with large raw data files (tested with 100-channel, 15-hour recordings, i.e. > 300 GB of raw data). Most parts make use of multiprocessing and scale well with tens of CPUs.
 
-Combinato is a collection of a few command-line tools and two GUIs, written in Python and depending on a few standard modules. It is being developed mostly for Linux, but it works on Windows and OS X, too.
+Combinato is a collection of a few command-line tools and two GUIs, written in Python and depending on a few standard modules. It is being developed mostly for Linux, but it works on Windows and MacOS, too.
 
 Since 2020, Combinato supports only Python3 and Qt5.
 
 ## Installation
 - [[Installation on Linux|Installation-on-Linux]] (recommended)
 - [[Installation on Windows|Installation-on-Windows]]
-- [[Installation on OS X|Installation-on-OSX]]
+- [[Installation on MacOS|Installation-on-MacOS]]
 
 ## Tutorial 
 - [[Part I|Tutorial-Synthetic-Data]]

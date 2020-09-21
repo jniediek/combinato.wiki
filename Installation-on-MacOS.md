@@ -1,14 +1,12 @@
-# Combinato Installation Instructions for OS X 
+# Combinato Installation Instructions for MacOS
 
 ## 1. Installing Python
 
-Any Python distribution should work. We use Combinato with Anaconda for OS X by Continuum. For now, please use the Python 2.7 version. 
+Any distribution of Python 3should work. We use Combinato with Anaconda for MacOS.
 
-You can download Anaconda from [https://www.continuum.io/downloads](https://www.continuum.io/downloads).
+You can download Anaconda from [https://www.anaconda.com/products/individual](https://www.anaconda.com/products/individual).
 
 Anaconda contains all packages that Combinato depends on (`scipy`, `matplotlib`, `pytables`, `pywt`, `pyqt`).
-
-If you are completely new to Python, you can now run the Anaconda "Test Drive" at [http://conda.pydata.org/docs/test-drive.html](http://conda.pydata.org/docs/test-drive.html).
 
 
 ## 2. Getting the Combinato code
@@ -21,7 +19,7 @@ If you do not use git, download Combinato from [https://github.com/jniediek/comb
 
 Save the repository to a convenient place, for example
 
-`/Applications/anaconda/lib/python2.7/site-packages`.
+`/Applications/anaconda/lib/python3.8/site-packages`.
 
 
 ## 3. Setting Paths
@@ -32,7 +30,7 @@ Combinato uses an executable file as backend for clustering. To automatically se
 
 Combinato is organized as a collection of executable scripts. These are the files named `css-*` in the repository's main folder. To be able to execute these scripts, add the repository's folder to your `$PATH`: The path is set in the file `.bash_profile` in your user directory. For example, this file should contain a line like
 
-`export PATH=$PATH:/Applications/anaconda/lib/python2.7/site-packages/combinato`.
+`export PATH=$PATH:/Applications/anaconda/lib/python3.8/site-packages/combinato`.
 
 For some of the tools in the subdirectories `signalviewer` and `tools`, it is necessary to add the repository's folder to `$PYTHONPATH` as well.
 
@@ -47,7 +45,7 @@ In case everything worked, you will see the following output:
 
     Found Combinato
     Found SPC binary
-    Your version of pytables is 3.2.2
+    Your version of pytables is 3.6.1
     Combinato clustering setup: no problems detected.
     Found display
     Found 'montage', plotting continuous data possible.

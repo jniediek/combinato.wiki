@@ -4,17 +4,16 @@
 
 Combinato works well on Windows, but it is primarily developed for Linux. Combinato is organized as a set of command line tools, which is optimal for remote servers and shell scripting, but might be cumbersome on Windows computers.
 
-So please consider using Combinato on Linux (or OS X). If you decide to use Windows, here are the instructions.
+So please consider using Combinato on Linux or MacOS. If you decide to use Windows, here are the instructions.
 
 ## 2. Installing Python
 
-Any Python distribution should work. We use Combinato with Anaconda for Windows by Continuum. For now, please use the Python 2.7 version. 
+Any distribution of Python3 should work. We use Combinato with Anaconda for Windows.
 
-You can download Anaconda from [https://www.continuum.io/downloads](https://www.continuum.io/downloads).
+You can download Anaconda from [https://www.anaconda.com/products/individual](https://www.anaconda.com/products/individual)
 
 Anaconda contains all packages that Combinato depends on (`scipy`, `matplotlib`, `pytables`, `pywt`, `pyqt`).
 
-If you are completely new to Python, you can now run the Anaconda "Test Drive" at [http://conda.pydata.org/docs/test-drive.html](http://conda.pydata.org/docs/test-drive.html).
 
 
 ## 3. Getting the Combinato code
@@ -47,7 +46,7 @@ In case everything worked, you will see the following output:
 
     Found Combinato
     Found SPC binary
-    Your version of pytables is 3.2.2
+    Your version of pytables is 3.6.1
     Combinato clustering setup: no problems detected.
     Found display
     Found 'montage', plotting continuous data possible.
@@ -64,7 +63,7 @@ or, if the current directory of your command prompt is different from the Combin
 
 `python C:\Path\To\Combinato\css-simple-clustering`.
 
-This is cumbersome, and this problem does not exist with Linux and OS X. See the [[FAQ|FAQ]] to learn why Combinato is made this way.
+This is cumbersome, and this problem does not exist with Linux and MacOS. See the [[FAQ|FAQ]] to learn why Combinato is made this way.
 
 ## 7. Support
 In case of any errors, feel free to contact me (Johannes) at `jonied@posteo.de`.

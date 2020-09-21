@@ -16,7 +16,7 @@ Combinato depends on `scipy`, `pywt`, `matplotlib`, `pytables`, and `pyqt`. Most
 
 For example, in Ubuntu and Debian
 
-`sudo apt-get install python-scipy python-matplotlib python-pywt python-tables python-qt4`
+`sudo apt-get install python3-scipy python3-matplotlib python3-pywt python3-tables python-pyqt5`
 
 installs all dependencies.
 
@@ -26,7 +26,7 @@ installs all dependencies.
 ### 3.1 Choosing the right clustering backend 
 Combinato uses a compiled executable file as backend for clustering. To automatically select the correct file for your operating system, navigate your shell to the Combinato repository and run
 
-`python setup_options.py`.
+`python3 setup_options.py`.
 
 ### 3.2 Setting Paths
 Combinato is organized as a collection of executable scripts. These are the files named `css-*` in the repository's main folder. To be able to execute these scripts, add the repository's folder to your `$PATH` as shown below.
@@ -47,13 +47,13 @@ and my shell's configuration (`/home/johannes/.bashrc`) contains
 
 1. Open a new shell
 2. Navigate to the Combinato repository
-3. Enter `python tools/test_installation.py`
+3. Enter `python3 tools/test_installation.py`
 
 In case everything worked, you will see the following output:
 
     Found Combinato
     Found SPC binary
-    Your version of pytables is 3.2.2
+    Your version of pytables is 3.6.1
     Combinato clustering setup: no problems detected.
     Found display
     Found 'montage', plotting continuous data possible.

@@ -3,7 +3,7 @@
 ## Installation
 - [[Installation on Linux|Installation-on-Linux]]
 - [[Installation on Windows|Installation-on-Windows]]
-- [[Installation on OS X|Installation-on-OSX]]
+- [[Installation on MacOS|Installation-on-MacOS]]
 
 ## Tutorial 
 - [[Part I|Tutorial-Synthetic-Data]]
