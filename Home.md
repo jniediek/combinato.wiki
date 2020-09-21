@@ -7,8 +7,7 @@ Combinato Spike Sorting works very well with large raw data files (tested with 1
 
 Combinato is a collection of a few command-line tools and two GUIs, written in Python and depending on a few standard modules. It is being developed mostly for Linux, but it works on Windows and OS X, too.
 
-## News
-There is a preliminary version support Python3 and Qt5 now, see [Python3 Qt5](Python3-Qt5)
+Since 2020, Combinato supports only Python3 and Qt5.
 
 ## Installation
 - [[Installation on Linux|Installation-on-Linux]] (recommended)
