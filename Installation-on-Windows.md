@@ -10,7 +10,7 @@ So please consider using Combinato on Linux or MacOS. If you decide to use Windo
 
 Any distribution of Python3 should work. We use Combinato with Anaconda for Windows.
 
-You can download Anaconda from [https://www.anaconda.com/products/individual](https://www.anaconda.com/products/individual)
+You can download Anaconda from [https://www.anaconda.com/products/individual](https://www.anaconda.com/products/individual).
 
 Anaconda contains all packages that Combinato depends on (`scipy`, `matplotlib`, `pytables`, `pywt`, `pyqt`).
 
@@ -41,7 +41,7 @@ Go to the Combinato folder that you downloaded. Inside this folder is another fo
 ## 6. Testing the Installation
 
 1. Open a new shell
-2. Navigate to the Combinato repository (in our example `C:\Users\YourUsername\PythonCode`.
+2. Navigate to the Combinato repository (in our example `C:\Users\YourUsername\PythonCode`).
 3. Enter `python tools/test_installation.py`
 
 In case everything worked, you will see the following output:
