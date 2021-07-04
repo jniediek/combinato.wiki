@@ -22,11 +22,9 @@ If you use git, clone the repository:
 
 `git clone https://github.com/jniediek/combinato.git`
 
-If you do not use git, download Combinato from [https://github.com/jniediek/combinato/archive/master.zip](https://github.com/jniediek/combinato/archive/master.zip).
+If you do not use git, download Combinato from [https://github.com/jniediek/combinato/archive/refs/heads/main.zip](https://github.com/jniediek/combinato/archive/refs/heads/main.zip)
 
-Save the repository to a convenient place, for example
-
-`C:\Users\YourUsername\Anaconda\Lib\site-packages`.
+Save the repository to a convenient place, for example `C:\Users\YourUsername\PythonCode`.
 
 
 ## 4. Setting Paths
@@ -35,11 +33,15 @@ Combinato uses an executable file as backend for clustering. To automatically se
 
 `python setup_options.py`.
 
+## 5. Moving combinato to a place on the Python path
 
-## 5. Testing the Installation
+Go to the Combinato folder that you downloaded. Inside this folder is another folder called `combinato`. This *inner* Combinato folder has to be in the Python search path. The simplest way to achieve that is to move it to the `site-packages`, for example `C:\Users\YourUsername\Anaconda\Lib\site-packages`. 
+
+
+## 6. Testing the Installation
 
 1. Open a new shell
-2. Navigate to the Combinato repository
+2. Navigate to the Combinato repository (in our example `C:\Users\YourUsername\PythonCode`.
 3. Enter `python tools/test_installation.py`
 
 In case everything worked, you will see the following output:
@@ -53,7 +55,7 @@ In case everything worked, you will see the following output:
 
 If you see `Plotting continuous data will not work`, don't worry. This feature requires ImageMagick, but it is not crucial.
 
-## 6. Using the Combinato Scripts
+## 7. Using the Combinato Scripts
 
 In Windows, you cannot simply run the scripts named `css-*`, but you have to prepend `python` to each command. For example, to run `css-simple-clustering`, enter
 
@@ -65,5 +67,5 @@ or, if the current directory of your command prompt is different from the Combin
 
 This is cumbersome, and this problem does not exist with Linux and MacOS. See the [[FAQ|FAQ]] to learn why Combinato is made this way.
 
-## 7. Support
+## 8. Support
 In case of any errors, feel free to contact me (Johannes) at `jonied@posteo.de`.
