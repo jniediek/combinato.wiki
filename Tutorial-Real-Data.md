@@ -1,33 +1,33 @@
 # Tutorial Part III
 
-In this part of the tutorial we will finally work with real data recorded from the right hippocampus.
+In this part of the tutorial we will finally work with real data recorded from the left hippocampus.
 
 ## 1. Download the data
-Download the file [CSC67.ncs](https://uni-bonn.sciebo.de/index.php/s/K1NLbTjVmO1Hx19). The password is `combi_data`.
+Download the file [CSC29.ncs](https://drive.google.com/file/d/1eUecelyTMOZxZu6BLXV7o-edrJVRQQ7X/view?usp=sharing).
 
 ## 2. Extract spikes and mask artifacts
 First make sure to delete the `local_options.py` and `local_options.pyc` files if they are still around them from a previous part of the tutorial.
 
 Similar to before, run
 
-`css-extract --files CSC67.ncs`
+`css-extract --files CSC29.ncs`
 
 to extract spikes. Then run
 
-`css-mask-artifacts --datafile CSC67/data_CSC67.h5` 
+`css-mask-artifacts --datafile CSC29/data_CSC29.h5` 
 
 to mask artifacts before spike sorting.
 
 ##### For the curious
 
 - Run `css-plot-rawsignal` to create an overview plot of the raw signal.
-- Run `css-plot-extracted --datafile CSC67/data_CSC67.h5` to create an overview plot of the extracted spikes before sorting.
+- Run `css-plot-extracted --datafile CSC29/data_CSC29.h5` to create an overview plot of the extracted spikes before sorting.
 
 Both plots are saved in the `overview` folder:
 
-![Plot of raw signal](images/overview_RMH3_CSC67.png)
+![Plot of raw signal](images/overview_LMH5_CSC29.png)
 
-![Plot of extracted spikes](images/spikes_RMH3_CSC67_pos.png)
+![Plot of extracted spikes](images/spikes_LMH5_CSC29_pos.png)
 
 You can use the program `css-overview-gui` to visualize summary statistics of all channels, and to quickly display the overview plots.
 
@@ -37,7 +37,7 @@ You can use the program `css-overview-gui` to visualize summary statistics of al
 
 Just as before, run 
 
-`css-simple-clustering --datafile CSC67/data_CSC67.h5`
+`css-simple-clustering --datafile CSC29/data_CSC29.h5`
 
 ## 4. Check the results
 
@@ -45,13 +45,15 @@ Just as before, run
 
 Run 
 
-`css-plot-sorted --datafile CSC67/data_CSC67.h5 --label sort_pos_simple` 
+`css-plot-sorted --datafile CSC29/data_CSC29.h5 --label sort_pos_simple` 
 
 to create an overview plot:
 
-![Plot of sorted spikes from CSC67](images/sorted_unknown_CSC67_pos_sort_pos_simple.png)
+![Plot of sorted spikes from CSC29](images/sorted_unknown_CSC29_pos_sort_pos_simple.png)
 
 You can also display this plot within `css-overview-gui`. This is useful if you work with *job files* (not part of the tutorial).
+
+*Warning: The following part of the tutorial is currently (February 2022) under construction*
 
 The overview plot shows a few problems: 
 
@@ -62,7 +64,7 @@ We will now use the `css-gui` to fix these problems.
 
 ### 4.2 Using the graphical user interface
 
-Open `css-gui` and load `CSC67` (File, Open). Then find the artifacts in the pull down menu. To move a cluster to the group *Artifacts*, just click on it and press `A`.
+Open `css-gui` and load `CSC29` (File, Open). Then find the artifacts in the pull down menu. To move a cluster to the group *Artifacts*, just click on it and press `A`.
 
 If you wonder what the purpose of the button labeled *Artifact* is: It is used to mark an entire group as artifact. This is useful if your analysis scripts acknowledge the different types of groups: you can then run your analyses for example for all groups, for non-artifacts only, or for single units only.
 
