@@ -1,11 +1,7 @@
 # Tutorial Part I
 
 ## 1. Download sample data
-In this part of the tutorial, we will work with synthetic (simulated) data. We will work with the file 
-
-[http://bioweb.me/CPGJNM2012-dataset/simulation_5.mat](http://bioweb.me/CPGJNM2012-dataset/simulation_5.mat).
-
-Download the file.
+In this part of the tutorial, we will work with synthetic (simulated) data. We will work with the file that you can [download here](https://drive.google.com/file/d/1n7gqWI4t1E0fdV47frgROck2J4EYp6QO/view?usp=sharing).
 
 ##### For the curious
 
