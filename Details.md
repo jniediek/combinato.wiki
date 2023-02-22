@@ -66,6 +66,8 @@ The data is stored in the `data_xyz.h5` files in the following way
 | neg.times | ... | ... |
 | neg.artifacts | ... | ... |
 | thr| (n_windows, 3) array | extraction thresholds with their start and end times |
+
+
 The following rules apply
 
 - Spikes are in microvolts, one row per spike, one column per sample
