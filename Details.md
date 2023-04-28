@@ -140,8 +140,8 @@ Some paramters in `options.py` control details of the sorting process. The most 
 |`ReclusterClusters`	      | Should large clusters be re-clustered? | True | Only set to False when you see *substantial* over-clustering|
 |`MinInputSizeRecluster`	      | Minimal size of a cluster to be re-clustered| 2000 | Lower when you see under-clustering of medium size clusters | 
 |`FirstMatchFactor` | Acceptance radius for first template matching step | .75 |Set to higher values when you need more template-matching |
-|`SecondMatchFactor`| Acceptance radius for second template matching step| 3| Set to lower values when see too liberal template matching |
-|`MaxDistGrouping` | Stop threshold for automatic cluster grouping | 2.2 | Most important parameter. Set to lower values (down to about 1.5) when you see too much grouping | 
+|`SecondMatchFactor`| Acceptance radius for second template matching step| 3| Set to lower values when you see overly liberal template matching |
+|`MaxDistMatchGrouping` | Stop threshold for automatic cluster grouping | 1.8 | Most important parameter. Set to lower values (down to about 1.5) when you see too much grouping | 
 
 *negative spikes*
 
